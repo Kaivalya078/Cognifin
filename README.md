@@ -7,6 +7,8 @@
 
 **Live:** [cognifin-eight.vercel.app](https://cognifin-eight.vercel.app) · **Eval results:** [/engineering](https://cognifin-eight.vercel.app/engineering)
 
+https://github.com/user-attachments/assets/3a7f0ac5-f56c-42c9-89b7-00b6bff3183c
+
 ![Cognifin answering a question with page citations](docs/screenshot-chat.png)
 
 Cognifin is a retrieval-augmented QA app over the NIFTY 100: FY2025 and FY2026 annual reports plus seven quarters of results. Ask in plain English ("What was Hindustan Unilever's profit after tax in FY2025?"). The answer comes back streamed, with page chips that open the source PDF at the cited page. Headline figures come from a table of results checked against the filings, not from the model's memory.
